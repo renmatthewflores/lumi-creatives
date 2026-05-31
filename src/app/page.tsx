@@ -42,17 +42,29 @@ export default async function Home() {
         {/* Hero Section */}
         <section className={styles.hero}>
           <div className={styles.heroGlow} />
-          <h1 className={styles.heroTitle}>
-            Unchain Your Spreadsheets.<br />
-            <span className={styles.heroHighlight}>Automate Your Output.</span>
-          </h1>
-          <p className={styles.heroDesc}>
-            Lumi Creatives design and deploy premium, high-performance spreadsheet automations and digital workflows. 
-            We turn hours of manual report collation into single-click instant operations.
-          </p>
-          <div className={styles.heroButtons}>
-            <a href="#calculator" className={styles.btnPrimary}>Calculate Savings</a>
-            <a href="#services" className={styles.btnSecondary}>Explore Services</a>
+          <div className={styles.heroContainer}>
+            <div className={styles.heroText}>
+              <h1 className={styles.heroTitle}>
+                Unchain Your Spreadsheets.<br />
+                <span className={styles.heroHighlight}>Automate Your Output.</span>
+              </h1>
+              <p className={styles.heroDesc}>
+                Lumi Creatives design and deploy premium, high-performance spreadsheet automations and digital workflows. 
+                We turn hours of manual report collation into single-click instant operations.
+              </p>
+              <div className={styles.heroButtons}>
+                <a href="#calculator" className={styles.btnPrimary}>Calculate Savings</a>
+                <a href="#services" className={styles.btnSecondary}>Explore Services</a>
+              </div>
+            </div>
+            <div className={styles.heroGraphicContainer}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img 
+                src="/hero-graphic.png" 
+                alt="Futuristic Automation Graphic" 
+                className={`${styles.heroGraphic} animate-float`}
+              />
+            </div>
           </div>
         </section>
 
